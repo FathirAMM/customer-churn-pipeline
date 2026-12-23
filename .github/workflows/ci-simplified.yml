@@ -11,6 +11,22 @@ env:
 
 jobs:
   # ==========================================
+  # Job 0: Syntax check (fast, no dependencies)
+  # ==========================================
+  syntax-check:
+    name: Python Syntax Check
+    runs-on: ubuntu-latest
+    steps:
+    - name: Checkout Code
+      uses: actions/checkout@v4
+    - name: Set up Python
+      uses: actions/setup-python@v5
+      with:
+        python-version: ${{ env.PYTHON_VERSION }}
+    - name: Compile every Python file
+      run: python -m compileall -q .
+
+  # ==========================================
   # Job 1: Data Validation & Drift Detection
   # ==========================================
   data-validation:

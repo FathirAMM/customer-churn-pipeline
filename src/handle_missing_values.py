@@ -73,9 +73,7 @@ class DropMissingValuesStrategy(MissingValueHandlingStrategy):
         Returns:
             DataFrame with rows dropped
         """
-            # initial_count = len(df)
-        
-            initial_count = df.count()
+        initial_count = df.count()
         
         if self.critical_columns:
             df_cleaned = df.dropna(subset=self.critical_columns)
@@ -83,7 +81,7 @@ class DropMissingValuesStrategy(MissingValueHandlingStrategy):
             # Drop rows with any null values
             df_cleaned = df.dropna()
         
-            final_count = df_cleaned.count()
+        final_count = df_cleaned.count()
         n_dropped = initial_count - final_count
         
         logger.info(f"✓ Dropped {n_dropped} rows with missing values")
