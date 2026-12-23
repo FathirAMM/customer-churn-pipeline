@@ -2,7 +2,7 @@
 
 A complete, production-grade machine learning system for predicting customer churn with real-time streaming, automated training, and comprehensive CI/CD validation.
 
-[![CI Status](https://img.shields.io/badge/CI-passing-brightgreen)]()
+[![CI](https://github.com/FathirAMM/customer-churn-pipeline/actions/workflows/ci-simplified.yml/badge.svg)](https://github.com/FathirAMM/customer-churn-pipeline/actions/workflows/ci-simplified.yml)
 [![Python 3.10](https://img.shields.io/badge/python-3.10-blue.svg)]()
 [![Docker](https://img.shields.io/badge/docker-ready-blue.svg)]()
 [![License](https://img.shields.io/badge/license-MIT-green.svg)]()
